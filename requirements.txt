@@ -1,0 +1,23 @@
+# Core Google Cloud AI SDKs
+google-cloud-aiplatform>=1.66.0   # Vertex AI SDK (latest stable)
+google-cloud-storage>=2.18.2      # For handling GCS buckets if needed
+google-auth>=2.35.0               # Authentication for Google Cloud
+
+# Optional: Newer Google GenAI SDK (parity with docs, flexible usage)
+google-genai>=0.3.0
+
+# Streamlit (for interface)
+streamlit>=1.38.0
+
+# Data / ML utilities
+pandas>=2.2.2
+numpy>=1.26.4
+scikit-learn>=1.5.1
+
+# Visualization (optional but useful)
+matplotlib>=3.9.2
+seaborn>=0.13.2
+
+# For APIs / integration
+requests>=2.32.3
+protobuf>=5.28.2  # Avoids compatibility issues with google-cloud
